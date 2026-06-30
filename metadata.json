@@ -1,0 +1,6 @@
+{
+  "name": "QuickCart",
+  "description": "A fully responsive, high-performance instant grocery delivery application with smart search, live tracking, and checkout experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
